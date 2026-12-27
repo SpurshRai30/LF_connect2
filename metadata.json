@@ -1,0 +1,6 @@
+{
+  "name": "Beat the Bot",
+  "description": "A one-screen browser Rock, Paper, Scissors canvas game against a pattern-learning bot that locks in its move before you pick. First to 10 wins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
